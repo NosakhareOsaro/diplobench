@@ -145,6 +145,31 @@ def render_markdown(
         lines += ["", "Stated limitations of this truth set:", ""]
         lines += [f"- {item}" for item in limitations]
 
+    pheno = run.phenotype_provenance
+    if pheno:
+        lines += [
+            "",
+            "## Phenotype table",
+            "",
+            "Used for the phenotype-level comparison below.",
+            "",
+            f"- Source: {pheno.get('source')}",
+            f"- Version: {pheno.get('version')}",
+            f"- Retrieved: {pheno.get('retrieved')}",
+            f"- Genes: {', '.join(pheno.get('genes') or []) or 'none'}",
+        ]
+        totals = (pheno.get("verification") or {}).get("totals") or {}
+        if totals:
+            lines.append(
+                f"- Verification: reproduces {totals.get('reproduced')} of the "
+                f"{totals.get('cpic_diplotypes')} diplotypes the source "
+                f"enumerates for these genes"
+            )
+        for gene, reason in (pheno.get("excluded_genes") or {}).items():
+            lines.append(f"- {gene} is not covered: {reason}")
+        if pheno.get("coverage_note"):
+            lines += ["", str(pheno["coverage_note"])]
+
     lines += ["", "## Cohort", ""]
     if run.cohort_counts:
         for level_name, counts in run.cohort_counts.items():

@@ -175,17 +175,74 @@ Phenotype assignment is clinical content with a version, an owner and a
 release schedule. It lives in a JSON file with its source recorded, and
 the report prints that version.
 
-The bundled table is a reduced extract covering the core alleles needed
-for six genes on the public panels. It is not a transcription of the
-current CPIC release and says so in its own `coverage_note`, which a
-test asserts is still there.
+The bundled table is generated from the CPIC API and verified against
+it. CPIC enumerates 25,666 diplotypes across the ten star-named genes;
+the generator recomputes every one of them from the compact table, using
+a second implementation written separately from the package's own, and
+refuses to write the file unless all 25,666 agree. A weighted sample is
+kept as a test fixture so the check also runs on every test run.
 
-Alleles not in the table raise `PhenotypeUnavailable`. Defaulting an
-unrecognised allele to normal function is the single most consequential
-wrong default available in this codebase: it would convert every gap in
-the table into a silent concordance improvement, because the two sides
-would agree on the default. Gaps surface as unsupported comparisons and
-are counted in the report.
+The verification is the point. A hand-maintained phenotype table drifts
+silently, and a wrong phenotype is not visibly wrong. Deriving the table
+from the authority and proving equivalence is the only way to know it is
+right, and the alternative, transcribing published band edges by hand,
+is how the earlier reduced table in this repository came to reimplement
+CYP2C19 as function-pair rules when CPIC in fact enumerates it.
+
+Three distinctions the table has to preserve:
+
+**Indeterminate is an answer.** CPIC assigns no function to 111 of 208
+CYP2D6 alleles. Its answer for a diplotype containing one is
+`Indeterminate`, not an error. Treating that as unassignable would move
+roughly 72% of CYP2D6's enumerated diplotypes out of the comparison.
+
+**An absent allele is not the same as an unassigned one.** CPIC knows
+`*102` and declines to give it a function; it has never heard of
+`*4321`. The first is a result, the second raises. Defaulting an
+unrecognised allele to normal function would convert every gap in the
+table into a silent concordance improvement, because both sides would
+agree on the default.
+
+**A tandem can be one named allele.** UGT1A1 `*80+*28` and CYP2D6
+`*36+*10` are single entries in CPIC's allele table with their own
+stated function, not two alleles to be combined. Decomposing them is
+what made 17 UGT1A1 diplotypes unrepresentable in the first attempt at
+this table.
+
+## Related work
+
+The question this tool measures has been studied. Gros-La-Faige,
+Génin and Herzig, "Benchmark of Open-Access Star-Allele Callers to
+Accurately Assess Haplotypes and Phenotypes in Pharmacogenetic Studies",
+*Clinical Pharmacology and Therapeutics* (2026), doi:10.1002/cpt.70365,
+compares PyPGx, ursaPGx, PharmCAT and Aldy across several genes and
+input data types, and reports how caller concordance varies with
+population ancestry. They found PyPGx and Aldy generally strongest, with
+ursaPGx best for CYP2D6 via Cyrius, and that imputation substantially
+recovers performance when only SNP-chip or low-pass data is available.
+
+So ancestry-stratified caller comparison is not a new idea, and this tool
+should not be presented as if it were. What it adds is of a different
+kind:
+
+- It is a reusable, installed, tested harness rather than the analysis
+  behind one paper. The measurement choices are enforced by code and
+  checked by tests, so the same comparison can be rerun against a new
+  caller release, or a different panel, without redoing the study.
+- It separates no-calls from errors as a first-class output, reports
+  intervals rather than point estimates, and withholds the homogeneity
+  test when the approximation does not hold.
+- It records provenance for every input and the phenotype table, so a
+  figure can be traced to the files that produced it.
+- It includes StellarPGx, which that benchmark does not. StellarPGx is
+  the caller used in the published sub-Saharan African CYP2D6
+  characterisations, so leaving it out means not measuring the state of
+  the art for those populations.
+
+Conversely, PyPGx, ursaPGx and Cyrius have no adapter here yet, and the
+published comparison rates two of them highly. That is the most
+significant coverage gap in this tool, and it is a gap in the comparison
+most worth making.
 
 ## Known limitations
 
@@ -193,12 +250,16 @@ are counted in the report.
   diplotypes cannot be included without a conversion step.
 - The adapters were written against published output formats. Only the
   fixtures guarantee their shape, not a live run of each tool.
-- Tandem haplotypes have no phenotype rule in the bundled table and are
-  reported as unsupported at the phenotype level. That is correct in the
-  sense that assigning a phenotype would be a guess, but it means
-  CYP2D6 phenotype coverage is incomplete for samples carrying `*36+*10`
-  and similar arrangements, which are common in East Asian populations.
-  This is a gap in exactly the kind of sample the tool is most intended
-  to examine.
+- Tandem arrangements that CPIC does not name as single alleles are
+  still reported as unsupported at the phenotype level, because
+  assigning a phenotype would be a guess. The common arrangements
+  (`*36+*10` and relatives) are named by CPIC and are handled.
+- DPYD and ABCG2 are out of scope for the phenotype table, since CPIC no
+  longer names their alleles with star nomenclature.
+- Lower-bounded copy numbers (`*10x≥3`) can be genuinely unassignable:
+  if more copies than the stated minimum would cross a band edge, no
+  phenotype is returned. Where the bounded allele has no activity, or
+  the minimum already reaches the open-ended top band, the phenotype is
+  exact despite the count being unknown.
 - Concordance against a consensus is not clinical accuracy, and nothing
   here measures outcomes.

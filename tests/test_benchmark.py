@@ -219,6 +219,35 @@ class TestWarnings:
             run_benchmark(truth=TruthSet.from_json(truth_path), call_sets=[])
 
 
+class TestPhenotypeProvenance:
+    def test_recorded_when_a_phenotype_level_ran(self, run) -> None:
+        pheno = run.phenotype_provenance
+        assert pheno is not None
+        assert "CPIC" in pheno["source"]
+        assert pheno["verification"]["totals"]["reproduced"] == 25666
+
+    def test_absent_when_no_phenotype_level_ran(
+        self, truth_path: Path, table_calls_path: Path
+    ) -> None:
+        # Recording a phenotype table that was never consulted would
+        # imply the figures depend on it.
+        result = run_benchmark(
+            truth=TruthSet.from_json(truth_path),
+            call_sets=[get_adapter("table").load(table_calls_path)],
+            levels=(MatchLevel.CORE,),
+            phenotypes=load_default_table(),
+        )
+        assert result.phenotype_provenance is None
+
+    def test_printed_in_the_report(self, run) -> None:
+        text = render_markdown(run)
+        assert "## Phenotype table" in text
+        assert "Verification: reproduces 25666" in text
+        # The exclusions have to reach the reader: DPYD is a gene they
+        # would otherwise assume was covered.
+        assert "DPYD is not covered" in text
+
+
 class TestSerialisation:
     def test_round_trips_to_json_safe_types(self, run) -> None:
         import json

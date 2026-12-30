@@ -108,6 +108,9 @@ class BenchmarkRun:
     levels: tuple[str, ...]
     genes: tuple[str, ...]
     warnings: list[str] = field(default_factory=list)
+    # Only set when a phenotype level was compared. A phenotype figure
+    # cannot be reproduced without knowing which table produced it.
+    phenotype_provenance: dict[str, Any] | None = None
 
     def by_tool(self, tool: str) -> list[GeneResult]:
         return [r for r in self.results if r.tool == tool]
@@ -133,6 +136,7 @@ class BenchmarkRun:
                 "name": self.truth_name,
                 "provenance": self.truth_provenance,
             },
+            "phenotype_table": self.phenotype_provenance,
             "cohort": {
                 "name": self.cohort_name,
                 "counts": self.cohort_counts,
@@ -265,6 +269,11 @@ def run_benchmark(
         results=results,
         truth_name=truth.name,
         truth_provenance=truth.provenance.as_dict(),
+        phenotype_provenance=(
+            phenotypes.provenance()
+            if phenotypes is not None and MatchLevel.PHENOTYPE in levels
+            else None
+        ),
         cohort_name=cohort.name if cohort else "none",
         cohort_counts=cohort_counts,
         tools={

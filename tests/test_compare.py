@@ -148,9 +148,9 @@ class TestPhenotypeLevel:
     def test_unknown_gene_is_unsupported(self, phenotypes) -> None:
         result = compare_strings(
             sample="S1",
-            gene="SLCO1B1",
-            truth="*1/*5",
-            query="*1/*5",
+            gene="GSTM1",
+            truth="*1/*2",
+            query="*1/*2",
             level=MatchLevel.PHENOTYPE,
             phenotypes=phenotypes,
         )

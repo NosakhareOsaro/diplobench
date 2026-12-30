@@ -90,6 +90,64 @@ class TestCopyNumber:
             parse_diplotype("*1x0/*4")
 
 
+class TestLowerBoundedCopies:
+    """``x>=3``, which CPIC writes ``x≥3``: at least three copies."""
+
+    def test_parsed_as_a_bound_not_an_exact_count(self) -> None:
+        dip = parse_diplotype("*1x≥3/*4")
+        assert dip is not None
+        allele = (
+            dip.haplotypes[1].units[0]
+            if dip.haplotypes[1].units[0].core == "1"
+            else dip.haplotypes[0].units[0]
+        )
+        assert allele.copies == 3
+        assert allele.copies_at_least
+        assert not allele.has_exact_copies
+
+    def test_ascii_spelling_is_accepted(self) -> None:
+        assert parse_diplotype("*1x>=3/*4") == parse_diplotype("*1x≥3/*4")
+
+    def test_round_trips_to_the_unicode_form(self) -> None:
+        assert str(parse_diplotype("*1x>=3/*4")) == "*1x≥3/*4"
+
+    def test_distinct_from_an_exact_count_and_from_xN(self) -> None:
+        bounded = parse_diplotype("*1x≥3/*4")
+        exact = parse_diplotype("*1x3/*4")
+        unresolved = parse_diplotype("*1xN/*4")
+        assert bounded != exact
+        assert bounded != unresolved
+        assert exact != unresolved
+
+    def test_no_exact_total_but_a_usable_minimum(self) -> None:
+        dip = parse_diplotype("*1x≥3/*4")
+        assert dip.total_copies is None
+        assert dip.minimum_copies == 4
+
+    def test_xN_bounds_nothing(self) -> None:
+        # The distinction the three forms exist for: xN gives no bound
+        # at all, so there is no minimum to report.
+        assert parse_diplotype("*1xN/*4").minimum_copies is None
+
+    def test_at_least_one_collapses_to_a_bare_allele(self) -> None:
+        # Three spellings of one copy must be one call, or two tools
+        # reporting the same thing would be scored as disagreeing.
+        bare = parse_diplotype("*1/*4")
+        assert parse_diplotype("*1x≥1/*4") == bare
+        assert parse_diplotype("*1x1/*4") == bare
+        assert str(parse_diplotype("*1x1/*4")) == "*1/*4"
+
+    def test_at_least_an_unknown_number_is_rejected(self) -> None:
+        with pytest.raises(ParseError, match="bounds nothing"):
+            parse_diplotype("*1x≥N/*4")
+
+    def test_bound_inside_a_tandem(self) -> None:
+        dip = parse_diplotype("*2x≥3/*36x2+*10x2")
+        assert dip is not None
+        assert str(dip) == "*2x≥3/*36x2+*10x2"
+        assert dip.minimum_copies == 7
+
+
 class TestTandems:
     def test_gene_conversion_tandem(self) -> None:
         hap = parse_haplotype("*36+*10")

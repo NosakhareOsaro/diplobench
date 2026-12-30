@@ -195,15 +195,40 @@ supported because CPIC uses both: activity score, where allele values are summed
 and the total falls into a band, and function category, where a pair of allele
 labels maps to a phenotype.
 
-The bundled table at `src/diplobench/data/phenotype_tables.json` is **reduced**.
-It covers the core alleles needed for six genes on the public reference panels
-and is not a complete transcription. Regenerate it from the current CPIC release
-before reporting anything.
+The bundled table at `src/diplobench/data/phenotype_tables.json` is generated
+from the CPIC API by `scripts/build_phenotype_table.py` and covers the ten genes
+CPIC names with star alleles: CYP2B6, CYP2C19, CYP2C9, CYP2D6, CYP3A5, NAT2,
+NUDT15, SLCO1B1, TPMT and UGT1A1.
 
-Alleles absent from the table raise rather than defaulting to normal function.
-Assuming normal function for an unrecognised CYP2D6 allele is the single most
-consequential wrong default available here, so gaps surface as unsupported
-comparisons instead of quietly inflating concordance.
+CPIC enumerates every diplotype for these genes, 25,666 in total. The bundled
+table is the compact form of that, and the generator **verifies it reproduces
+all 25,666 of CPIC's own answers** before writing it. A sample of the
+enumeration is kept as a test fixture so the package is checked against CPIC on
+every run, not just at generation time. Regenerate after any CPIC release:
+
+```sh
+python3 scripts/build_phenotype_table.py
+```
+
+DPYD and ABCG2 are excluded on purpose. CPIC now names DPYD alleles by HGVS
+cDNA change (`c.1905+1G>A`) and ABCG2 alleles by rsID, so neither is a
+star-allele gene any more. A caller emitting legacy DPYD star names needs a
+mapping step first, which is a separate problem.
+
+Three behaviours worth knowing:
+
+- **An allele with no established function gives `Indeterminate`, not an
+  error.** That is CPIC's own answer, and 111 of 208 CYP2D6 alleles are in that
+  state. Treating it as a failure would move thousands of real calls out of the
+  comparison.
+- **An allele absent from the table raises.** The distinction matters: CPIC
+  knows `*102` and declines to assign it a function, but has never heard of
+  `*4321`. The first is an answer, the second is a gap. Assuming normal function
+  for an unrecognised CYP2D6 allele is the single most consequential wrong
+  default available here.
+- **CPIC's hedged phenotypes are preserved.** `Likely Poor Metabolizer` is not
+  collapsed into `Poor Metabolizer`, because collapsing them would overstate
+  certainty.
 
 ## Documentation
 

@@ -274,7 +274,9 @@ class TestOtherCommands:
         assert main(["phenotype"]) == EXIT_OK
         out = capsys.readouterr().out
         assert "CYP2D6" in out
-        assert "reduced" in out.lower()
+        assert "CPIC" in out
+        # The coverage note has to reach the operator, not just the file.
+        assert "Regenerate" in out
 
     def test_phenotype_maps_one_diplotype(self, capsys) -> None:
         assert (
@@ -289,7 +291,7 @@ class TestOtherCommands:
 
     def test_phenotype_reports_an_unsupported_gene(self, capsys) -> None:
         assert (
-            main(["phenotype", "--gene", "SLCO1B1", "--diplotype", "*1/*5"]) == EXIT_USAGE
+            main(["phenotype", "--gene", "GSTM1", "--diplotype", "*1/*2"]) == EXIT_USAGE
         )
 
 

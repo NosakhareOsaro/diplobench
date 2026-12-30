@@ -1,0 +1,6038 @@
+{
+ "description": "Diplotype to phenotype pairs taken verbatim from the CPIC API, used to check that this package reproduces CPIC's own answers. Selection is weighted towards tandems, copy number and rare phenotypes, which is where the mapping is most likely to be wrong.",
+ "source": "https://api.cpicpgx.org/v1/diplotype",
+ "retrieved": "2026-12-30",
+ "selection": "all tandem/copy-number strings plus >=8 per phenotype plus 60 random, capped at 460 per gene, seed 20261230",
+ "pairs": [
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*1/*10",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*1/*15",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*1/*2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*1/*4",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*10/*12",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*10/*15",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*11/*11",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*11/*39",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*12/*12",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*12/*29",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*12/*31",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*12/*36",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*13/*31",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*14/*15",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*14/*21",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*14/*34",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*15/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*17/*17",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*17/*32",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*17/*38",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*17/*39",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*17/*44",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*18/*18",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*18/*25",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*18/*42",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*19/*31",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*2/*2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*2/*24",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*2/*26",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*2/*32",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*2/*38",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*2/*39",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*2/*4",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*2/*6",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*20/*20",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*20/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*20/*41",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*20/*45",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*21/*24",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*22/*33",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*22/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*22/*48",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*23/*25",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*23/*45",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*24/*30",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*24/*34",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*26/*30",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*27/*35",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*27/*42",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*27/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*28/*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*28/*30",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*29/*31",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*3/*27",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*3/*31",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*3/*40",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*30/*41",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*31/*31",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*31/*43",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*31/*45",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*32/*37",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*32/*40",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*32/*42",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*32/*49",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*33/*42",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*34/*34",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*35/*41",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*35/*49",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*36/*44",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*37/*44",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*38/*40",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*38/*44",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*38/*45",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*39/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*4/*17",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*4/*31",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*4/*32",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*4/*38",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*4/*4",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*4/*49",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*4/*5",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*41/*49",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*42/*45",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*42/*46",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*43/*43",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*5/*10",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*5/*32",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*5/*34",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*5/*5",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*6/*24",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*6/*35",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*6/*48",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*6/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*7/*18",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*7/*31",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*7/*8",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*8/*22",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*8/*25",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2B6",
+   "diplotype": "*9/*17",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*1/*10",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*1/*11",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*1/*15",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*1/*17",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*1/*3",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*1/*35",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*1/*37",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*10/*16",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*10/*18",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*10/*38",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*11/*13",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*11/*17",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*11/*24",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*11/*31",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*11/*35",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*12/*15",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*12/*25",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*13/*13",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*13/*16",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*13/*17",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*13/*18",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*13/*22",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*13/*38",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*14/*18",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*14/*19",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*14/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*14/*34",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*15/*16",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*15/*17",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*15/*18",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*15/*22",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*15/*28",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*15/*30",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*16/*16",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*16/*19",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*16/*24",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*16/*31",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*16/*33",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*17/*17",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*17/*18",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*17/*22",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*17/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*17/*28",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*17/*37",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*17/*38",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*18/*22",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*18/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*18/*30",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*18/*33",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*19/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*2/*10",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*2/*2",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*2/*25",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*2/*3",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*2/*31",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*2/*38",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*2/*4",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*22/*25",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*22/*39",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*23/*25",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*25/*26",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*26/*32",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*26/*33",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*26/*36",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*28/*30",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*28/*34",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*28/*38",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*3/*15",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*3/*34",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*3/*36",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*3/*4",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*3/*5",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*3/*7",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*30/*30",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*31/*33",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*32/*33",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*32/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*33/*33",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*33/*34",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*35/*35",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*38/*38",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*38/*39",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*39/*39",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*4/*14",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*4/*16",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*4/*17",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*4/*22",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*4/*26",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*4/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*5/*12",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*5/*13",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*5/*15",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*5/*17",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*5/*19",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*5/*28",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*5/*36",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*5/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*6/*11",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*6/*12",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*6/*24",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*6/*25",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*6/*28",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*6/*29",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*7/*12",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*7/*16",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*7/*24",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*7/*26",
+   "phenotype": "Likely Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*7/*8",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*8/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*8/*28",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*8/*36",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*9/*11",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*9/*15",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*9/*16",
+   "phenotype": "Likely Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*9/*29",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C19",
+   "diplotype": "*9/*32",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*1/*1",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*1/*9",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*10/*19",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*11/*68",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*12/*34",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*12/*41",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*12/*44",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*12/*49",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*13/*16",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*13/*43",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*13/*55",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*13/*64",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*13/*75",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*14/*29",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*14/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*15/*60",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*16/*19",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*16/*64",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*18/*18",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*19/*53",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*19/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*2/*31",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*2/*46",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*2/*49",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*20/*52",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*20/*55",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*20/*65",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*21/*22",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*21/*27",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*21/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*22/*42",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*22/*73",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*23/*43",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*24/*44",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*24/*52",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*24/*72",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*27/*52",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*28/*29",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*28/*35",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*3/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*3/*45",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*3/*5",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*3/*9",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*35/*63",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*35/*74",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*36/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*36/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*36/*40",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*36/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*37/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*37/*46",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*37/*52",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*38/*65",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*38/*70",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*39/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*4/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*4/*56",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*4/*61",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*4/*8",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*43/*49",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*45/*48",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*45/*74",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*46/*50",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*47/*70",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*48/*62",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*5/*25",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*5/*44",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*5/*75",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*50/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*52/*68",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*56/*66",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*58/*69",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*6/*16",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*6/*24",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*6/*38",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*6/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*6/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*60/*66",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*61/*61",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*61/*66",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*64/*75",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*68/*74",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*70/*73",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*8/*46",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*8/*48",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*9/*12",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2C9",
+   "diplotype": "*9/*9",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1/*56",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10/*13+*2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10/*17x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10/*43x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*101/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*102/*120",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*103/*143",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*104/*157",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10x2/*106",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10x2/*140",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10x2/*163",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10x2/*22",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10x2/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10x2/*45",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*10x2/*54",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*11/*36+*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*11/*41x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*11/*51",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*112/*134",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*112/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*118/*153",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*12/*13+*1",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*12/*41x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*121/*133",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*121/*137",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*121/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*122/*152",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*129/*141",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*112",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*123",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*25",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*28",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*32",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*36x2+*10",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*38",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*53",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*70",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1/*98",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*101",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*131",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*137",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*14",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*142",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*146",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*15",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*28",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*32",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*38",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*40",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*46",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*55",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*69",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*83",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*1x2/*85",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*103",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*109",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*111",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*113",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*118",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*119",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*14",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*45",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*54",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*65",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*84",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*2/*89",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*107",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*114",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*129",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*21",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*22",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*35x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*40",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*82",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*13+*68x2+*4/*91",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*132/*161",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*136/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*14/*38",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*14/*41x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*142/*146",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*143/*148",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*146x2/*158",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*146x2/*161",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*15/*41x3",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*15/*43x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*156/*158",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17/*142",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17/*36x2+*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17/*45x2",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17/*68+*4",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*101",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*103",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*104",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*108",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*119",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*134",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*137",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*155",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*158",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*20",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*28",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*32",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*39",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*58",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*60",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*68",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*69",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*81",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*17x2/*96",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*19/*132",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*19/*36x2+*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*100",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*104",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*111",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*119",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*155",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*29",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*36",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*39",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*41x3",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*68",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*68+*2",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x2/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*102",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*11",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*114",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*13+*2",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*132",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*133",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*138",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*141",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*142",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*162",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*27x2",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*28",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*36+*10",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*36x2+*10",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*42",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*46",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*52",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*53",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*59",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*9",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*1x≥3/*92",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2/*28x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2/*36+*10x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2/*36x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2/*4x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*22/*41x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*24/*36+*10",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*24/*48",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*25/*29x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*25/*36x2+*10x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*25/*41x3",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27/*138",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27/*29x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27/*36+*10x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27x2/*108",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27x2/*118",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27x2/*147",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27x2/*41x3",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27x2/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27x2/*88",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27x2/*89",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*27x2/*96",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28/*131",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28/*81",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28/*99",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28x2/*102",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28x2/*112",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28x2/*121",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28x2/*122",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28x2/*158",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28x2/*44",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28x2/*68+*4",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28x2/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*28x2/*90",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29/*131",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*116",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*124",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*136",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*143",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*148",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*36",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*39",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*45x2",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*29x2/*99",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*104",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*109",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*114",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*116",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*117",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*139",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*21",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*28x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*29",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*29x2",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*35",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*4x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*58",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x2/*75",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*102",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*109",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*113",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*137",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*148",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*18",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*42",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*64",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*65",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*2x≥3/*99",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3/*36x2+*10",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3/*45x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3/*6x2",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*34/*101",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*34/*36+*10x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*34/*36x2+*10x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*34/*68+*4",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*35/*43x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*35x2/*118",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*35x2/*136",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*35x2/*142",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*35x2/*143",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*35x2/*146",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*35x2/*156",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*35x2/*157",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*35x2/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*116",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*118",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*119",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*123",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*156",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*163",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*41x3",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*58",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*64",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*68",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*72",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*81",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10/*83",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*124",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*128",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*133",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*153",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*39",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*41x3",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*45",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*49",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*65",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*68",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*68+*4",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36+*10x2/*82",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36/*36+*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36/*41x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10/*124",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10/*146",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10/*69",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10/*70",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10/*95",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*102",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*106",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*109",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*113",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*144",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*158",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*41x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*43x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*54",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*69",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*81",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*83",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*87",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2+*10x2/*90",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2/*127",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2/*129",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2/*144",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2/*146",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2/*39",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2/*70",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2/*73",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2/*89",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*36x2/*95",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*37/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*37/*68+*4",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*39/*96",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*101",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*111",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*12",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*128",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*143",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*144",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*163",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*18",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*41x3",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*45x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*3x2/*98",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4/*102",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4/*36+*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4/*51",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*40/*41x3",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*40/*43x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*40/*45x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*40/*68+*4",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41/*148",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41/*43x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41/*96",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x2/*120",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x2/*141",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x2/*45x2",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x2/*51",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x2/*52",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x2/*85",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x2/*98",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x3/*107",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x3/*119",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x3/*145",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x3/*149",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*41x3/*56",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*42/*118",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*43/*119",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*43/*134",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*43x2/*129",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*43x2/*133",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*43x2/*142",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*43x2/*61",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*43x2/*69",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*43x2/*83",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*45x2/*110",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*45x2/*123",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*45x2/*137",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*45x2/*138",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*45x2/*160",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*45x2/*46",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*45x2/*58",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*45x2/*75",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*46/*68+*2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*48/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*11",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*114",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*135",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*136",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*155",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*20",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*24",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*36+*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*39",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*48",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*81",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*83",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x2/*9x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*108",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*121",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*161",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*36+*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*38",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*45x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*48",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*61",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*64",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*68",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*68+*4",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*7",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*75",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*4x≥3/*87",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*5/*45x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*50/*68+*2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*50/*68+*4",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*51/*122",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*52/*65",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*54/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*54/*68+*4",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*55/*63",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*55/*68+*2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6/*27x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6/*35x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6/*88",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*60/*127",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*62/*117",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*62/*136",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*2/*118",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*2/*131",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*2/*156",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*2/*162",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*2/*69",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*2/*82",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*2/*85",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*2/*94",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*2/*97",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*4/*105",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*4/*111",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*4/*130",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*4/*132",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*4/*149",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*4/*152",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*4/*159",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*68+*4/*88",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*69/*143",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*69/*161",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*103",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*122",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*127",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*13+*68x2+*4",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*130",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*140",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*152",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*30",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*31",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*36+*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*36x2",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*38",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*39",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*52",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*53",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*6x2/*55",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*7/*13+*1x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*7/*28x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*7/*68+*4",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*74/*137",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*75/*159",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*8/*106",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*8/*28x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*8/*35x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*8/*36x2+*10x2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*82/*127",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*87/*116",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9/*13+*1x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9/*146",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9/*22",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9/*35x2",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*94/*127",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*96/*129",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*97/*146x2",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*107",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*110",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*116",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*119",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*123",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*133",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*142",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*15",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*18",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*27x2",
+   "phenotype": "Ultrarapid Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*42",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*68+*4",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*69",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*86",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*91",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP2D6",
+   "diplotype": "*9x2/*99",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*1/*1",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*1/*3",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*1/*6",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*1/*7",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*1/*8",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*1/*9",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*3/*3",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*3/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*3/*7",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*3/*8",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*3/*9",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*6/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*6/*7",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*6/*8",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*6/*9",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*7/*7",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*7/*8",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*7/*9",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*8/*8",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*8/*9",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "CYP3A5",
+   "diplotype": "*9/*9",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*1",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*21",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*30",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*38",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*4",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*48",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*52",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*57",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*6",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*63",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*67",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*1/*73",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*10/*29",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*10/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*10/*45",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*10/*69",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*14/*55",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*14/*62",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*14/*76",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*15/*19",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*15/*64",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*16/*48",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*19/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*21/*31",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*21/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*21/*66",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*27/*39",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*27/*46",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*27/*68",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*27/*75",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*29/*53",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*29/*64",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*30/*30",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*30/*53",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*31/*65",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*32/*34",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*32/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*32/*50",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*32/*54",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*32/*74",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*33/*51",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*33/*60",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*34/*49",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*36/*41",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*37/*40",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*37/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*38/*41",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*39/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*4/*16",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*4/*29",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*4/*33",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*4/*35",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*4/*4",
+   "phenotype": "Rapid Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*4/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*4/*45",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*40/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*41/*52",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*43/*49",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*44/*70",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*46/*48",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*46/*51",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*46/*52",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*47/*48",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*47/*68",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*49/*58",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*49/*68",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*5/*14",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*5/*45",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*53/*61",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*54/*63",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*55/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*59/*61",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*6/*19",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*6/*27",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*6/*41",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*60/*73",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*62/*66",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*64/*69",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*67/*70",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*67/*73",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*68/*70",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*69/*76",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*7/*31",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*7/*42",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*7/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NAT2",
+   "diplotype": "*70/*71",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*1",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*13",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*14",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*16",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*19",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*2",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*20",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*5",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*7",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*8",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*1/*9",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*10/*10",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*10/*17",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*10/*18",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*10/*22",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*11/*13",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*11/*20",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*11/*22",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*11/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*12/*15",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*12/*18",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*12/*20",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*12/*22",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*13/*15",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*13/*16",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*13/*19",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*13/*20",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*13/*22",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*14/*17",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*14/*18",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*14/*22",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*15/*18",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*15/*19",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*15/*20",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*15/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*16/*17",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*17/*17",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*18/*20",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*19/*19",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*19/*22",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*2/*12",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*2/*14",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*2/*16",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*2/*21",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*2/*22",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*2/*3",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*2/*8",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*20/*20",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*21/*22",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*22/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*23/*23",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*3/*10",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*3/*11",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*3/*13",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*3/*16",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*3/*17",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*3/*18",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*3/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*3/*9",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*4/*10",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*4/*16",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*4/*17",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*4/*19",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*4/*21",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*4/*22",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*4/*7",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*5/*10",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*5/*21",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*5/*8",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*5/*9",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*6/*11",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*6/*12",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*6/*13",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*6/*15",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*6/*20",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*6/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*6/*8",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*7/*11",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*7/*15",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*7/*16",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*7/*21",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*7/*7",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*8/*10",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*8/*11",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*8/*13",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*8/*16",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*8/*17",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*8/*18",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*8/*21",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*8/*8",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*9/*10",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*9/*13",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*9/*20",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "NUDT15",
+   "diplotype": "*9/*22",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*1/*1",
+   "phenotype": "Normal Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*1/*14",
+   "phenotype": "Normal Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*1/*15",
+   "phenotype": "Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*1/*20",
+   "phenotype": "Normal Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*1/*23",
+   "phenotype": "Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*1/*29",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*1/*37",
+   "phenotype": "Normal Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*10/*24",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*10/*45",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*10/*48",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*10/*49",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*11/*14",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*11/*26",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*11/*33",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*11/*41",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*11/*47",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*14/*14",
+   "phenotype": "Increased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*14/*20",
+   "phenotype": "Increased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*14/*25",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*14/*26",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*14/*27",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*14/*28",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*14/*37",
+   "phenotype": "Normal Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*14/*47",
+   "phenotype": "Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*14/*48",
+   "phenotype": "Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*15/*16",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*15/*32",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*16/*19",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*19/*27",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*19/*31",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*19/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*19/*39",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*19/*47",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*2/*20",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*2/*28",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*2/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*2/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*20/*20",
+   "phenotype": "Increased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*20/*31",
+   "phenotype": "Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*20/*37",
+   "phenotype": "Normal Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*20/*39",
+   "phenotype": "Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*20/*41",
+   "phenotype": "Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*20/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*20/*49",
+   "phenotype": "Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*23/*32",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*23/*34",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*23/*39",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*24/*25",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*24/*27",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*24/*45",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*25/*44",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*25/*45",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*25/*48",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*26/*31",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*26/*32",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*26/*33",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*26/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*28/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*28/*39",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*28/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*29/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*30/*39",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*30/*45",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*31/*45",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*31/*47",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*31/*48",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*32/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*33/*34",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*33/*37",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*34/*39",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*34/*47",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*36/*42",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*36/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*37/*37",
+   "phenotype": "Normal Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*37/*39",
+   "phenotype": "Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*37/*43",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*4/*20",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*4/*27",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*4/*31",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*4/*44",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*4/*47",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*4/*9",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*40/*47",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*41/*45",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*41/*47",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*41/*49",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*44/*48",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*5/*15",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*5/*27",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*5/*39",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*5/*41",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*5/*47",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*6/*11",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*6/*34",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*8/*11",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*8/*32",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*8/*39",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*9/*11",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*9/*23",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*9/*32",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*9/*33",
+   "phenotype": "Possible Decreased Function"
+  },
+  {
+   "gene": "SLCO1B1",
+   "diplotype": "*9/*45",
+   "phenotype": "Poor Function"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*1/*1",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*1/*21",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*1/*28",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*1/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*1/*40",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*1/*6",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*1/*8",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*10/*21",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*10/*32",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*10/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*11/*31",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*11/*36",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*11/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*11/*44",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*12/*32",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*12/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*12/*40",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*13/*23",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*13/*32",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*13/*35",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*14/*25",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*14/*26",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*14/*44",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*15/*33",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*15/*34",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*15/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*15/*44",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*16/*23",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*16/*33",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*16/*35",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*16/*42",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*16/*45",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*16/*47",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*17/*17",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*17/*30",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*17/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*18/*25",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*18/*27",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*19/*27",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*19/*43",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*2/*11",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*2/*43",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*2/*8",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*2/*9",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*21/*26",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*22/*30",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*22/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*22/*42",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*22/*45",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*23/*38",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*24/*29",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*24/*30",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*24/*41",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*24/*42",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*26/*35",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*28/*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*28/*47",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*31/*35",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*32/*34",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*32/*35",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*34/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*34/*45",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*36/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*36/*40",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3A/*33",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3A/*45",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3B/*27",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3B/*30",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3B/*32",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3B/*43",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3B/*44",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3B/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3B/*9",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3C/*30",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3C/*47",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*3C/*5",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*4/*13",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*4/*39",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*4/*41",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*40/*47",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*5/*16",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*5/*34",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*5/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*5/*41",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*5/*9",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*6/*32",
+   "phenotype": "Possible Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*7/*13",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*8/*14",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*8/*17",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*8/*19",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*8/*41",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*8/*44",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*8/*47",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "TPMT",
+   "diplotype": "*9/*36",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*1/*1",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*1/*27",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*1/*28",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*1/*36",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*1/*37",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*1/*6",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*1/*80",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*1/*80+*28",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*1/*80+*37",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*27/*27",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*27/*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*27/*36",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*27/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*27/*80",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*27/*80+*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*27/*80+*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*28/*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*28/*36",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*28/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*28/*80",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*28/*80+*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*28/*80+*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*36/*36",
+   "phenotype": "Normal Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*36/*37",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*36/*80",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*36/*80+*28",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*36/*80+*37",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*37/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*37/*80",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*37/*80+*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*37/*80+*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*6/*27",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*6/*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*6/*36",
+   "phenotype": "Intermediate Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*6/*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*6/*6",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*6/*80",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*6/*80+*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*6/*80+*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*80+*28/*80+*28",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*80+*28/*80+*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*80+*37/*80+*37",
+   "phenotype": "Poor Metabolizer"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*80/*80",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*80/*80+*28",
+   "phenotype": "Indeterminate"
+  },
+  {
+   "gene": "UGT1A1",
+   "diplotype": "*80/*80+*37",
+   "phenotype": "Indeterminate"
+  }
+ ]
+}
