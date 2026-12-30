@@ -156,6 +156,13 @@ the contract; when a tool changes its output, a fixture is what tells you.
 
 ## Truth sets
 
+`data/truth/getrm_v4.json` ships with the package: 1,032 GeT-RM consensus calls
+over 259 samples for CYP2C9, CYP2C19, CYP2D6, NUDT15, TPMT and UGT1A1, built by
+`scripts/build_getrm_truth.py` from the consolidated tables under
+`data/truth/sources/`. The build excludes rather than resolves the 51 entries
+where the published table offers two readings or states that no consensus was
+reached, and lists each one with its reason; see `data/truth/README.md`.
+
 A truth set bundles calls with provenance in one file. Provenance is required,
 not optional metadata:
 

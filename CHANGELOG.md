@@ -6,6 +6,17 @@ Format follows Keep a Changelog. Versions follow semantic versioning.
 
 ### Added
 
+- `data/truth/getrm_v4.json`, a real truth set: 1,032 GeT-RM consensus
+  calls over 259 samples for CYP2C9, CYP2C19, CYP2D6, NUDT15, TPMT and
+  UGT1A1, with the source tables and their checksums under
+  `data/truth/sources/`.
+- `scripts/build_getrm_truth.py`, which builds it. Ambiguous entries
+  are excluded rather than resolved, notation rewrites are named, and
+  where two sources disagree the precedence applied is recorded with
+  both values.
+- `scripts/extract_pharminform_validation.py`, which turns a
+  PharmInform validation run into a call table, discarding that run's
+  own verdicts and keeping only the calls.
 - `scripts/build_phenotype_table.py`, which regenerates the phenotype
   table from the CPIC API and verifies it reproduces all 25,666
   diplotypes CPIC enumerates for the ten star-named genes before

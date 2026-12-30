@@ -244,6 +244,38 @@ published comparison rates two of them highly. That is the most
 significant coverage gap in this tool, and it is a gap in the comparison
 most worth making.
 
+## Building a truth set from a published table
+
+The GeT-RM consolidated tables are typeset for human readers, and three
+properties of them have to be handled before they are a truth set.
+
+**An ambiguous consensus is not a truth value.** `*1/*1 (*1/*17)` means
+the laboratories did not converge. Resolving it to the first reading
+would credit a caller for picking either one about half the time, which
+would be a measurement artefact sitting inside the thing everything
+else is measured against. Those entries are excluded, individually, with
+the reason recorded in the file. 51 of 1,083 entries went this way, and
+the counts are printed next to the coverage figures so a reader can see
+the denominator was chosen rather than found.
+
+**Notation is not interpretation.** `(*28 + *60)` is one haplotype
+carrying two variants, written with brackets and spaces; `*28+*60` is
+the same call. Rewriting it is transcription. The rules applied are
+named in the output so the rewrite can be checked, rather than being
+buried in a regular expression.
+
+**Sources disagree, so precedence has to be declared.** The 2019
+CN-aware CYP2D6 study and the consolidated table give NA18564 as
+`*2A/*36+*10` and `*2/*36+*10`. The study takes precedence for the
+samples it covers, and the override is written out with both values
+rather than silently applied.
+
+The build refuses to write a file whose entries do not parse, and
+reloads what it wrote through the ordinary loader before reporting
+success. This matters more than it looks: an unparseable truth entry
+discovered half way through a benchmark run wastes the run, and a
+silently dropped one shrinks the denominator without saying so.
+
 ## Known limitations
 
 - No VCF adapter yet, so a caller that emits variant calls rather than
