@@ -1,0 +1,5 @@
+#Aldy v4.4
+#Gene	SolutionID	Major	Minor	Copy	Allele	Location	Type	Coverage	Effect	dbSNP	Code	Status
+#Solution 1: *1, *1
+#Solution 2: *1, *17
+CYP2D6	1	1	1	0	1	42522613	SNP	40	.	rs28371706	.	NORMAL

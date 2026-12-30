@@ -1,0 +1,142 @@
+{
+  "source": "CPIC gene-specific allele functionality and diplotype-phenotype tables",
+  "version": "reduced-2026-12",
+  "retrieved": "2026-12-30",
+  "coverage_note": "Reduced table. Covers the core alleles needed to score the GeT-RM reference panel for six genes. It is not a complete transcription of the CPIC tables and must be regenerated from the current CPIC release before any result is reported. Alleles absent here raise PhenotypeUnavailable rather than defaulting to normal function, so gaps surface as unsupported comparisons instead of silently inflating concordance.",
+  "genes": {
+    "CYP2D6": {
+      "model": "activity_score",
+      "notes": "Activity values follow the CPIC CYP2D6 allele functionality table. Alleles not listed are deliberately absent rather than defaulted: assuming normal function for an unrecognised CYP2D6 allele is the single most consequential wrong default in this file.",
+      "alleles": {
+        "*1": 1.0,
+        "*2": 1.0,
+        "*35": 1.0,
+        "*9": 0.5,
+        "*17": 0.5,
+        "*29": 0.5,
+        "*41": 0.5,
+        "*10": 0.25,
+        "*3": 0.0,
+        "*4": 0.0,
+        "*5": 0.0,
+        "*6": 0.0,
+        "*7": 0.0,
+        "*8": 0.0,
+        "*11": 0.0,
+        "*12": 0.0,
+        "*13": 0.0,
+        "*14": 0.0,
+        "*15": 0.0,
+        "*16": 0.0,
+        "*19": 0.0,
+        "*20": 0.0,
+        "*21": 0.0,
+        "*36": 0.0,
+        "*38": 0.0,
+        "*40": 0.0,
+        "*42": 0.0,
+        "*44": 0.0,
+        "*56": 0.0,
+        "*57": 0.0,
+        "*62": 0.0
+      },
+      "bands": [
+        { "min": 0.0, "max": 0.0, "phenotype": "Poor Metabolizer" },
+        { "min": 0.0, "min_exclusive": true, "max": 1.25, "max_exclusive": true, "phenotype": "Intermediate Metabolizer" },
+        { "min": 1.25, "max": 2.25, "phenotype": "Normal Metabolizer" },
+        { "min": 2.25, "min_exclusive": true, "phenotype": "Ultrarapid Metabolizer" }
+      ]
+    },
+
+    "CYP2C9": {
+      "model": "activity_score",
+      "alleles": {
+        "*1": 1.0,
+        "*2": 0.5,
+        "*8": 0.5,
+        "*3": 0.0,
+        "*5": 0.0,
+        "*6": 0.0,
+        "*11": 0.0
+      },
+      "bands": [
+        { "min": 2.0, "phenotype": "Normal Metabolizer" },
+        { "min": 1.0, "max": 1.5, "phenotype": "Intermediate Metabolizer" },
+        { "min": 0.0, "max": 0.5, "phenotype": "Poor Metabolizer" }
+      ]
+    },
+
+    "CYP2C19": {
+      "model": "function_category",
+      "alleles": {
+        "*1": "normal_function",
+        "*38": "normal_function",
+        "*17": "increased_function",
+        "*2": "no_function",
+        "*3": "no_function",
+        "*4": "no_function",
+        "*5": "no_function",
+        "*6": "no_function",
+        "*7": "no_function",
+        "*8": "no_function"
+      },
+      "category_rules": {
+        "normal_function|normal_function": "Normal Metabolizer",
+        "no_function|normal_function": "Intermediate Metabolizer",
+        "no_function|no_function": "Poor Metabolizer",
+        "increased_function|normal_function": "Rapid Metabolizer",
+        "increased_function|increased_function": "Ultrarapid Metabolizer",
+        "increased_function|no_function": "Intermediate Metabolizer"
+      }
+    },
+
+    "TPMT": {
+      "model": "function_category",
+      "alleles": {
+        "*1": "normal_function",
+        "*2": "no_function",
+        "*3A": "no_function",
+        "*3B": "no_function",
+        "*3C": "no_function",
+        "*4": "no_function"
+      },
+      "category_rules": {
+        "normal_function|normal_function": "Normal Metabolizer",
+        "no_function|normal_function": "Intermediate Metabolizer",
+        "no_function|no_function": "Poor Metabolizer"
+      }
+    },
+
+    "UGT1A1": {
+      "model": "function_category",
+      "notes": "*80 is in near-complete linkage with *28 and is reported by some callers in its place. It is listed as decreased function here to match that reporting, which is a benchmarking convenience, not a claim about the variant's independent effect.",
+      "alleles": {
+        "*1": "normal_function",
+        "*28": "decreased_function",
+        "*37": "decreased_function",
+        "*6": "decreased_function",
+        "*80": "decreased_function"
+      },
+      "category_rules": {
+        "normal_function|normal_function": "Normal Metabolizer",
+        "decreased_function|normal_function": "Intermediate Metabolizer",
+        "decreased_function|decreased_function": "Poor Metabolizer"
+      }
+    },
+
+    "DPYD": {
+      "model": "activity_score",
+      "notes": "DPYD is designated by variant as often as by star allele, and CPIC scores it per variant. Only the star allele forms are covered here. A caller that reports rs67376798 or HapB3 by rsID rather than as a star allele will produce unsupported comparisons at phenotype level, which is correct: this table cannot score them.",
+      "alleles": {
+        "*1": 1.0,
+        "*2A": 0.0,
+        "*13": 0.0
+      },
+      "bands": [
+        { "min": 2.0, "phenotype": "Normal Metabolizer" },
+        { "min": 1.0, "max": 1.5, "phenotype": "Intermediate Metabolizer" },
+        { "min": 0.0, "max": 0.5, "phenotype": "Poor Metabolizer" }
+      ]
+    }
+  }
+}

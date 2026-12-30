@@ -1,0 +1,76 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ["3.11", "3.12", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Install
+        run: python -m pip install --upgrade pip && pip install -e '.[dev]'
+
+      - name: Check there are no runtime dependencies
+        # The no-dependency constraint is load bearing: the package has
+        # to install next to genotyping tools that pin numpy and scipy.
+        # A dependency added by accident would not fail any test.
+        run: |
+          python - <<'EOF'
+          import tomllib
+          with open("pyproject.toml", "rb") as handle:
+              deps = tomllib.load(handle)["project"]["dependencies"]
+          if deps:
+              raise SystemExit(f"runtime dependencies were added: {deps}")
+          EOF
+
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+
+      - name: Type check
+        run: mypy
+
+      - name: Test
+        run: pytest --cov=diplobench --cov-report=term-missing --cov-fail-under=85
+
+      - name: Worked example
+        run: |
+          diplobench run \
+            --truth data/truth/example_truth.json \
+            --panel data/panels/example.panel \
+            --calls table=data/example_calls.tsv \
+            --level core \
+            --out runs/ci
+          test -s runs/ci/report.md
+          test -s runs/ci/results.json
+          test -s runs/ci/manifest.json
+
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install build twine
+      - run: python -m build
+      - run: twine check dist/*

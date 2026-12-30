@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "diplobench: concordance benchmarking for pharmacogene star allele callers"
+abstract: >-
+  Compares diplotype calls from several star allele callers against a
+  consensus truth set at a stated level of nomenclature resolution,
+  reporting concordance with intervals and no-call rates separately and
+  stratified by population group.
+type: software
+authors:
+  - family-names: "Osaro"
+    given-names: "Nosakhare Odionfo"
+    orcid: "https://orcid.org/0009-0004-9778-1161"
+repository-code: "https://github.com/NosakhareOsaro/diplobench"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-30"
+keywords:
+  - pharmacogenomics
+  - star alleles
+  - benchmarking
+  - concordance
+  - CYP2D6
+  - bioinformatics

@@ -1,0 +1,21 @@
+{
+  "title": "NA12878",
+  "genes": {
+    "CPIC": {
+      "CYP2C19": {
+        "gene": "CYP2C19",
+        "sourceDiplotypes": [
+          { "allele1": { "name": "*1" }, "allele2": { "name": "*17" } }
+        ]
+      },
+      "CYP2D6": {
+        "gene": "CYP2D6",
+        "sourceDiplotypes": [ { "label": "*3/*4" } ]
+      },
+      "TPMT": {
+        "gene": "TPMT",
+        "sourceDiplotypes": [ { "label": "*1/*1" } ]
+      }
+    }
+  }
+}

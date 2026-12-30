@@ -1,0 +1,5 @@
+Sample: NA19239
+Gene: CYP2D6
+Likely genotypes: *17/*29
+Candidate genotypes: *17/*29
+Called by: StellarPGx

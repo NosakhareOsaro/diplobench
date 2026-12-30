@@ -1,0 +1,19 @@
+{
+  "title": "NA18861",
+  "genes": {
+    "CPIC": {
+      "CYP2C19": {
+        "gene": "CYP2C19",
+        "sourceDiplotypes": [ { "label": "*1/*1" } ]
+      },
+      "CYP2D6": {
+        "gene": "CYP2D6",
+        "sourceDiplotypes": [ { "label": "*1/*1" }, { "label": "*1/*17" } ]
+      },
+      "TPMT": {
+        "gene": "TPMT",
+        "sourceDiplotypes": [ { "label": "*1/*3A" } ]
+      }
+    }
+  }
+}

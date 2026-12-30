@@ -1,0 +1,24 @@
+{
+  "name": "example",
+  "provenance": {
+    "source": "GeT-RM consolidated pharmacogenetic reference material genotypes",
+    "version": "worked example",
+    "retrieved": "2026-12-30",
+    "url": "https://www.cdc.gov/labquality/get-rm/",
+    "coverage_note": "Eight samples, for demonstrating the command line only. Not a usable truth set for reporting.",
+    "limitations": [
+      "Reference material panels over-represent normal-function alleles.",
+      "Consensus for several samples predates the 2024 DPYD reassessment."
+    ]
+  },
+  "calls": {
+    "NA12878": { "CYP2C19": "*1/*17", "CYP2D6": "*3/*4", "TPMT": "*1/*1" },
+    "NA18861": { "CYP2C19": "*1/*1",  "CYP2D6": "*1/*17", "TPMT": "*1/*3A" },
+    "NA19239": { "CYP2C19": "*1/*2",  "CYP2D6": "*17/*29", "TPMT": "*1/*1" },
+    "NA18526": { "CYP2C19": "*2/*3",  "CYP2D6": "*10/*10", "TPMT": "*1/*1" },
+    "NA19017": { "CYP2C19": "*1/*1",  "CYP2D6": "*1/*17", "TPMT": "*1/*1" },
+    "HG00436": { "CYP2C19": "*2/*2",  "CYP2D6": "*1/*10", "TPMT": "*1/*1" },
+    "NA07000": { "CYP2C19": "*1/*2",  "CYP2D6": "*1/*1",  "TPMT": "*1/*1" },
+    "NA19700": { "CYP2C19": "*1/*17", "CYP2D6": "*2/*17", "TPMT": "*1/*1" }
+  }
+}

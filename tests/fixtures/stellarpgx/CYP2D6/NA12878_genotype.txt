@@ -1,0 +1,5 @@
+Sample: NA12878
+Gene: CYP2D6
+Likely genotypes: *3/*4; *4/*3
+Candidate genotypes: *3/*4
+Called by: StellarPGx

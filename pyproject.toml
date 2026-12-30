@@ -1,0 +1,108 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "diplobench"
+version = "0.1.0"
+description = "Concordance benchmarking for pharmacogene star allele callers, stratified by population group"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+    { name = "Nosakhare Odionfo Osaro" },
+]
+keywords = [
+    "pharmacogenomics",
+    "star alleles",
+    "benchmarking",
+    "concordance",
+    "CYP2D6",
+    "bioinformatics",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Typing :: Typed",
+]
+
+# No runtime dependencies. This installs into an environment that
+# already holds the genotyping tools and their pins, so it must not
+# force a resolution.
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.6",
+    "mypy>=1.11",
+]
+
+[project.scripts]
+diplobench = "diplobench.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/NosakhareOsaro/diplobench"
+Issues = "https://github.com/NosakhareOsaro/diplobench/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/diplobench"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/tests",
+    "/data",
+    "/docs",
+    "/scripts",
+    "/README.md",
+    "/LICENSE",
+    "/CITATION.cff",
+    "/CHANGELOG.md",
+    "/Makefile",
+]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-q --strict-markers --strict-config"
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 90
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle
+    "F",    # pyflakes
+    "I",    # isort
+    "B",    # bugbear
+    "UP",   # pyupgrade
+    "SIM",  # simplify
+    "RUF",
+]
+ignore = [
+    "E501",    # line length is handled by the formatter
+    "B008",    # argparse defaults are evaluated once on purpose
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402"]
+
+[tool.mypy]
+python_version = "3.11"
+packages = ["diplobench"]
+strict = true
+warn_unreachable = true
+# Tests exercise deliberate type violations to check error handling.
+exclude = ["^tests/"]

@@ -1,0 +1,8 @@
+{
+  "sample": "NA18861",
+  "gene_rows": [
+    { "gene": "CYP2C19", "diplotype": "*1/*1", "phenotype": "Normal Metabolizer", "confidence_level": "high", "proxy_only_alleles": [] },
+    { "gene": "CYP2D6", "diplotype": "not called", "phenotype": null, "confidence_level": "low", "proxy_only_alleles": [] },
+    { "gene": "TPMT", "diplotype": "*1/*3A", "phenotype": "Intermediate Metabolizer", "confidence_level": "medium", "proxy_only_alleles": [] }
+  ]
+}
